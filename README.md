@@ -1,8 +1,10 @@
 # es6-server-lib-blueprint
 
+> **Historical project — no longer maintained.** This repository is preserved as a reference to earlier work. It does not receive maintenance or security updates and is not recommended as a starting point for new projects.
+
 > Blueprint for building an ES6 server library and publish it to NPM.
 
-If you want to write an _NPM module_ with _ES6_ this is repository is a good starting point for you. Clone it and dig into `/src` and `/test` folder to write functionalities and unit tests.
+This was a starter template for writing an _NPM module_ with _ES6_, with `/src` and `/test` folders for functionality and unit tests. The original build and test instructions below are retained for historical reference.
 
 ## Folder Structure
 
